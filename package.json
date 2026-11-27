@@ -1,0 +1,9 @@
+{
+  "name": "cognita-ai",
+  "private": true,
+  "description": "Atalhos para rodar o Cognita AI (backend + frontend + banco).",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "parar": "docker compose stop"
+  }
+}

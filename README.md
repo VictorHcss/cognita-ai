@@ -21,7 +21,23 @@ cognita-ai/
 - Node.js 20+
 - Docker (opcional, para banco local) **ou** um projeto no Supabase
 
-## Rodando em desenvolvimento
+## Rodando (jeito rápido)
+
+**Dois cliques em `iniciar.cmd`** (Windows) ou, na pasta do projeto:
+
+```bash
+npm run dev
+```
+
+Um comando faz tudo: na primeira vez instala as dependências e cria o `backend/.env`;
+abre o Docker Desktop se estiver fechado; liga o banco; aplica as migrations; sobe backend
+e frontend juntos e abre http://localhost:3000.
+
+- **Ctrl+C** (ou fechar a janela) desliga backend e frontend.
+- O banco continua ligado para a próxima vez ser rápida. Para desligá-lo: `npm run parar`.
+- Se o Cognita já estiver rodando, o comando só abre o navegador.
+
+## Rodando passo a passo (manual)
 
 ### 1. Banco de dados (opcional, local)
 
